@@ -3,7 +3,7 @@
   "short_name": "Sémaphore",
   "description": "Revue de presse personnelle par secteur, résumée en français, deux éditions par jour.",
   "lang": "fr",
-  "id": "./",
+  "id": "/semaphore/",
   "start_url": "./#/une",
   "scope": "./",
   "display": "standalone",
